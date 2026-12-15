@@ -1,1 +1,0 @@
-Add your own screenshots here: EC2 running, Security Group inbound rules (hide account details), PuTTY terminal, and live website.
