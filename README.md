@@ -2,7 +2,7 @@
 
 ## Student Details
 - **Name:** Rohan Sawant
-- **Batch:** Final Year – Batch 2027
+- **Batch:** AWS - batch -1
 
 ## Project Name
 **Simple Static Website Hosting Using AWS EC2 and Apache**
